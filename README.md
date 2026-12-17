@@ -2,6 +2,7 @@
 
 
 ## Conteúdo do repositório
+- `rastrigin_pso.ipynb`: Notebook Jupyter autocontido, com todo o código do projeto (biblioteca, experimento final e busca em grade opcional). Já contém as saídas e os gráficos da última execução.
 - `run.py`: Ponto de entrada multiplataforma (Windows, macOS, Linux).
 - `src/tune.py`: Script de ajuste de parâmetros do PSO. O script realiza uma busca em grade (*grid search*) piloto para descobrir $N_p$, $w$, $c_1$, $c_2$ e $v_{max}$ de cada caso de teste.
 - `src/experiment.py`: Experimento final. Roda 30 vezes cada caso de teste (C1, C2), calcula as estatísticas descritivas, o teste T pareado e a comparação com o Algoritmo Genético e a Evolução Diferencial, e grava os resultados em `results/` (`runs.csv`, `individuals.csv`, `summary.json`, `convergence.png`, `boxplot.png` e `boxplot_vs_previous.png`).
@@ -10,6 +11,8 @@
 
 
 ## Como executar?
+
+**Opção mais simples:** abra `rastrigin_pso.ipynb` (Jupyter ou VS Code) e execute todas as células (*Run All*) a partir da raiz do repositório. O notebook reproduz o experimento final e regenera os arquivos em `results/` (requer `numpy`, `scipy`, `matplotlib` e `jupyter`). Os passos abaixo são a alternativa via linha de comando.
 
 1. (Opcional) No terminal, execute `python run.py setup` para criar o ambiente virtual (`.venv`) e instalar as dependências de `requirements.txt`.
 
