@@ -1,0 +1,69 @@
+{
+  "master_seed": 2026,
+  "runs": 30,
+  "cases": {
+    "C1": {
+      "name": "C1: PSO global (gbest)",
+      "best": 28.55989225972985,
+      "worst": 72.8152612295155,
+      "mean": 51.48390444465103,
+      "std": 10.204239794431777,
+      "median": 50.898105590436046,
+      "mean_time_s": 0.685553229533313,
+      "best_solution_max_abs_x": 1.0022668313132035
+    },
+    "C2": {
+      "name": "C2: PSO em anel (lbest)",
+      "best": 157.2785655981179,
+      "worst": 245.04031401879718,
+      "mean": 201.15684657059214,
+      "std": 20.675798325520702,
+      "median": 208.83393183568552,
+      "mean_time_s": 0.27101015473344886,
+      "best_solution_max_abs_x": 2.1097314285024305
+    }
+  },
+  "paired_t_test": {
+    "t": -32.26403670310125,
+    "p_value": 2.8279339415347767e-24,
+    "df": 29,
+    "mean_difference_C1_minus_C2": -149.67294212594115,
+    "shapiro_p_differences": 0.3091717128579311,
+    "wilcoxon_p": 1.862645149230957e-09,
+    "reject_H0_at_0.05": true
+  },
+  "pso_vs_previous": {
+    "AG": {
+      "best_pso_case": "C1",
+      "case": "C2: Crossover Aritm\u00e9tico + Muta\u00e7\u00e3o N\u00e3o Uniforme",
+      "runs": 30,
+      "best": 0.0023805628,
+      "worst": 0.0104240031,
+      "mean": 0.005180595056666667,
+      "std": 0.00190139451267923,
+      "mean_time_s": 1.0249866666666667,
+      "pso_mean": 51.48390444465103,
+      "welch_t": 27.631708351170392,
+      "welch_p_value": 2.206748970412414e-22,
+      "mannwhitney_p": 3.019859359162157e-11,
+      "paired_t_p_value": 2.208137016426658e-22,
+      "reject_H0_at_0.05": true
+    },
+    "DE": {
+      "best_pso_case": "C1",
+      "case": "C1: DE/rand/1/bin",
+      "runs": 30,
+      "best": 128.7872740457,
+      "worst": 231.3684082186,
+      "mean": 168.88708242462332,
+      "std": 25.032065265792674,
+      "mean_time_s": 0.27298666666666666,
+      "pso_mean": 51.48390444465103,
+      "welch_t": -23.788210529434235,
+      "welch_p_value": 1.4067146949267894e-24,
+      "mannwhitney_p": 3.019859359162157e-11,
+      "paired_t_p_value": 1.3436246497256362e-20,
+      "reject_H0_at_0.05": true
+    }
+  }
+}
